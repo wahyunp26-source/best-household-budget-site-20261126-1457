@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Rivera Household Budget</title>
+<meta name="description" content="HomeLedger: a working household budget site — dashboard, budget planner, transaction ledger, bills tracker, savings goals and money tools for one family's month.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">🏠</span>
+      <span class="brand-text"><strong>HomeLedger</strong><small>The Rivera Household · Maya, Daniel, Leo &amp; Sofia</small></span>
+    </a>
+    <div class="head-month">
+      <span class="tag light">November 2026</span>
+      <span class="head-note">Take-home pay $7,180 · Budget $4,615</span>
+    </div>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/budget" data-route="budget">Budget Planner</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/bills" data-route="bills">Bills &amp; Subscriptions</a>
+    <a href="#/goals" data-route="goals">Savings Goals</a>
+    <a href="#/tools" data-route="tools">Money Tools</a>
+  </nav>
+</header>
+<main id="view" class="view"></main>
+<footer class="site-foot">
+  <p><strong>HomeLedger</strong> — one family's money, kept in one place. Figures are the Riveras' November 2026, worked out live from the ledger on the Transactions page.</p>
+  <p class="muted">Runs entirely from its own files: no accounts, no tracking, nothing leaves the browser.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
